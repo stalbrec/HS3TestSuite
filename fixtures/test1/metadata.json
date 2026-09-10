@@ -1,0 +1,1 @@
+{"description": "test", "modified_from_source": false, "notes": "", "reference_backend": "ghcr.io/hep-statistics-serialization-standard/<repo>/roofit-backend:e3a793", "schema_version": "2", "source": "fantasy", "test_id": "test1", "title": "test1", "nll_scans": [{"parameters": ["alpha"], "points": [[1.0], [2.0], [0.0]], "pdf": "sig", "data": "data"}]}
